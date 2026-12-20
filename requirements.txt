@@ -1,0 +1,8 @@
+gradio
+pdfplumber
+langchain-text-splitters
+langchain-huggingface
+langchain-chroma
+langchain-ollama
+sentence-transformers
+chromadb
